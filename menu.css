@@ -1,0 +1,19 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.menu-item {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.menu-item h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.menu-item p {
+  color: #666;
+}
